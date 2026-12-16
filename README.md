@@ -16,7 +16,7 @@
 <table cellspacing="0" cellpadding="12" border="1" style="border-collapse:separate; border-spacing:0; border:1px solid #ccc; width:100%;">
   <tr>
     <td style="background:#f9f9f9; text-align:center;">
-      &quot;If you try to micromanage yourself all you're going to do is make yourself miserable.&quot;<br><strong>— Naval Ravikant</strong>
+      &quot;What loneliness is more lonely than distrust?&quot;<br><strong>— George Eliot</strong>
     </td>
   </tr>
 </table>
