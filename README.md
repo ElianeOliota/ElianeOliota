@@ -11,12 +11,12 @@
 ---
 
 <!-- thought:start -->
-<p><img src="https://img.shields.io/badge/27%2F12%2F2026-Zen--Thought-blue" alt="Date badge" /></p>
+<p><img src="https://img.shields.io/badge/28%2F12%2F2026-Zen--Thought-blue" alt="Date badge" /></p>
 
 <table cellspacing="0" cellpadding="12" border="1" style="border-collapse:separate; border-spacing:0; border:1px solid #ccc; width:100%;">
   <tr>
     <td style="background:#f9f9f9; text-align:center;">
-      &quot;What you do today can improve all your tomorrows.&quot;<br><strong>— Ralph Marston</strong>
+      &quot;Stress happens when the mind resists what is.&quot;<br><strong>— Dan Millman</strong>
     </td>
   </tr>
 </table>
